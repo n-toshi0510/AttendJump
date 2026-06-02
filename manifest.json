@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "AttendJump",
+  "version": "1.0.0",
+  "description": "Open registered attendance URLs in a new tab at scheduled weekly times.",
+  "permissions": [
+    "storage",
+    "alarms",
+    "tabs"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "AttendJump",
+    "default_popup": "popup.html"
+  }
+}

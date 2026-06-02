@@ -1,0 +1,168 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 360px;
+  margin: 0;
+  color: #1f2933;
+  background: #f6f8fb;
+  font: 14px/1.45 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.app {
+  padding: 16px;
+}
+
+.header {
+  margin-bottom: 14px;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+h1 {
+  color: #102a43;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+h2 {
+  margin: 18px 0 10px;
+  color: #334e68;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.form {
+  display: grid;
+  gap: 10px;
+  padding: 12px;
+  border: 1px solid #d9e2ec;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+label {
+  display: grid;
+  gap: 5px;
+  color: #334e68;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+input,
+select {
+  width: 100%;
+  min-height: 36px;
+  padding: 7px 9px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  color: #1f2933;
+  background: #ffffff;
+}
+
+input::placeholder {
+  color: #94a3b8;
+  opacity: 0.5;
+}
+
+input:focus,
+select:focus {
+  border-color: #2f80ed;
+  outline: 2px solid rgba(47, 128, 237, 0.18);
+}
+
+.error {
+  min-height: 18px;
+  color: #b42318;
+  font-size: 12px;
+}
+
+.primary-button,
+.secondary-button,
+.danger-button {
+  min-height: 34px;
+  padding: 7px 10px;
+  border: 0;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.primary-button {
+  color: #ffffff;
+  background: #2f80ed;
+}
+
+.secondary-button {
+  color: #123c69;
+  background: #dbeafe;
+}
+
+.secondary-button[disabled] {
+  color: #64748b;
+  background: #e2e8f0;
+  cursor: default;
+}
+
+.danger-button {
+  color: #ffffff;
+  background: #c2410c;
+}
+
+.reminder-list {
+  display: grid;
+  gap: 10px;
+}
+
+.reminder-card {
+  display: grid;
+  gap: 7px;
+  padding: 12px;
+  border: 1px solid #d9e2ec;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.reminder-title {
+  color: #102a43;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.reminder-time {
+  color: #486581;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.reminder-url {
+  overflow: hidden;
+  color: #3b5268;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.reminder-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.empty-state {
+  padding: 12px;
+  border: 1px dashed #bcccdc;
+  border-radius: 8px;
+  color: #627d98;
+  background: #ffffff;
+}

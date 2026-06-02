@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AttendJump</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="app">
+      <header class="header">
+        <h1>AttendJump</h1>
+      </header>
+
+      <form id="reminder-form" class="form" novalidate>
+        <label>
+          <span>Reminder name</span>
+          <input id="title" type="text" autocomplete="off" placeholder="Monday 2nd period Information Theory">
+        </label>
+
+        <label>
+          <span>URL</span>
+          <input id="url" type="url" autocomplete="off" placeholder="https://example.com/attendance">
+        </label>
+
+        <label>
+          <span>Day of the week</span>
+          <select id="day-of-week">
+            <option value="">Select day</option>
+            <option value="0">Sunday</option>
+            <option value="1">Monday</option>
+            <option value="2">Tuesday</option>
+            <option value="3">Wednesday</option>
+            <option value="4">Thursday</option>
+            <option value="5">Friday</option>
+            <option value="6">Saturday</option>
+          </select>
+        </label>
+
+        <label>
+          <span>Time</span>
+          <input id="time" type="time">
+        </label>
+
+        <p id="error-message" class="error" role="alert" aria-live="polite"></p>
+        <button class="primary-button" type="submit">Add reminder</button>
+      </form>
+
+      <section class="reminders-section" aria-labelledby="reminders-heading">
+        <h2 id="reminders-heading">Registered reminders</h2>
+        <div id="reminder-list" class="reminder-list"></div>
+      </section>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
